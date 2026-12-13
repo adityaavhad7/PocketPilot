@@ -1,1 +1,1 @@
-project live link - pocketpilott.netlify.app
+Take control of your money - https://pocketpilott.netlify.app
